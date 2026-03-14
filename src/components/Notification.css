@@ -1,0 +1,41 @@
+.notification {
+  position: fixed;
+  top: 88px; right: 24px;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 18px;
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-lg);
+  min-width: 280px;
+  max-width: 380px;
+  animation: slideIn 0.3s ease both;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateX(40px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+.notification--success { background: #f0fdf4; border-left: 4px solid var(--success); color: #15803d; }
+.notification--error   { background: var(--urgent-bg); border-left: 4px solid var(--crimson); color: var(--crimson-dark); }
+.notification--warning { background: var(--warning-bg); border-left: 4px solid var(--warning); color: #92400e; }
+.notification--info    { background: #eff6ff; border-left: 4px solid #3b82f6; color: #1e40af; }
+
+.notification__icon { font-size: 16px; flex-shrink: 0; }
+.notification__msg  { flex: 1; line-height: 1.4; }
+
+.notification__close {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 12px;
+  opacity: 0.5;
+  padding: 2px;
+  flex-shrink: 0;
+  transition: opacity 0.2s;
+}
+.notification__close:hover { opacity: 1; }

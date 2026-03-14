@@ -1,0 +1,29 @@
+/* append to Auth.css */
+.reg-steps {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  margin-bottom: 28px;
+}
+.reg-step {
+  width: 32px; height: 32px;
+  border-radius: 50%;
+  background: var(--border);
+  color: var(--ink-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 700;
+  transition: all 0.3s;
+}
+.reg-step--active {
+  background: var(--crimson);
+  color: white;
+}
+.reg-step-line {
+  width: 80px;
+  height: 2px;
+  background: var(--border);
+}
